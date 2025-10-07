@@ -2,8 +2,8 @@
 - 👀 I’m interested in ... cybersecurity, web applications and football.
 - 🌱 I’m currently learning ... BS(Cybersecurity) from DHA Suffa University
 - 💞️ I’m looking to collaborate on ... any project to learn and share my knowledge
-- 📫 How to reach me ... wait please
-- 😄 Pronouns: ...
+- 📫 How to reach me ... on my linkedin or my gmail
+- 😄 Pronouns: he/him
 - ⚡ Fun fact: ... 
 
 <!---
