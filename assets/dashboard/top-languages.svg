@@ -20,7 +20,7 @@
             /* Selector detects Firefox */
             .header { font-size: 15.5px; }
           }
-
+          
     @keyframes slideInAnimation {
       from {
         width: 0;
@@ -60,10 +60,10 @@
       animation: growWidthAnimation 0.6s ease-in-out forwards;
     }
     .progress-background { fill: #ddd; }
+    
+          
 
-
-
-
+          
       /* Animations */
       @keyframes scaleInAnimation {
         from {
@@ -81,16 +81,16 @@
           opacity: 1;
         }
       }
-
-
+    
+          
         </style>
 
-
+        
         <defs>
-
-
+          
+          
         </defs>
-
+        
 
         <rect
           data-testid="card-bg"
@@ -105,7 +105,7 @@
           stroke-opacity="1"
         />
 
-
+        
       <g
         data-testid="card-title"
         transform="translate(25, 35)"
@@ -119,149 +119,149 @@
       >Most Used Languages</text>
     </g>
       </g>
-
+    
 
         <g
           data-testid="main-card-body"
           transform="translate(0, 55)"
         >
-
+          
     <svg data-testid="lang-items" x="25">
-
-
+      
+  
       <mask id="rect-mask">
           <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
         </mask>
-
+        
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="146.4"
+          width="145.94"
           height="8"
           fill="#A97BFF"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="146.4"
+          x="145.94"
           y="0"
-          width="26.34"
+          width="26.26"
           height="8"
           fill="#dbb284"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="172.74"
+          x="172.2"
           y="0"
-          width="24.07"
+          width="24.78"
           height="8"
           fill="#3572A5"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="196.81"
+          x="196.98"
           y="0"
-          width="21.76"
+          width="21.69"
           height="8"
           fill="#f1e05a"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="218.57"
+          x="218.67"
           y="0"
-          width="12.31"
+          width="12.27"
           height="8"
           fill="#b07219"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="230.88"
+          x="230.94"
           y="0"
-          width="17.84"
+          width="17.81"
           height="8"
           fill="#012456"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="238.72"
+          x="238.75"
           y="0"
-          width="16.47"
+          width="16.45"
           height="8"
           fill="#3178c6"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="245.19"
+          x="245.2"
           y="0"
-          width="14.8"
+          width="14.79"
           height="8"
           fill="#ff5a03"
         />
-
-
+      
+      
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin 58.56%
+        Kotlin 58.38%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#dbb284" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Pawn 10.54%
+        Pawn 10.50%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 9.63%
+        Python 9.91%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 8.70%
+        JavaScript 8.68%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java 4.92%
+        Java 4.91%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#012456" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PowerShell 3.13%
+        PowerShell 3.12%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 2.59%
+        TypeScript 2.58%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
@@ -273,8 +273,9 @@
     </g>
   </g></g>
     </g>
-
+  
     </svg>
-
+  
         </g>
       </svg>
+    
