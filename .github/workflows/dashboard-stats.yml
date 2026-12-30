@@ -1,0 +1,72 @@
+name: Update dashboard assets
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-refresh
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Generate GitHub statistics card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&bg_color=0b0815&title_color=ffb347&icon_color=ffb347&text_color=fff7de&border_color=30234d&include_all_commits=true&count_private=false
+          path: assets/dashboard/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=0b0815&title_color=ffb347&text_color=fff7de&border_color=30234d&hide=html,css
+          path: assets/dashboard/top-languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Refresh locally hosted dashboard assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SKIP_STATS: "1"
+        run: python scripts/update_dashboard.py
+
+      - name: Validate generated assets
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for path in sorted(Path("assets/dashboard").glob("*.svg")):
+              ET.parse(path)
+              if "something went wrong" in path.read_text(encoding="utf-8").lower():
+                  raise SystemExit(f"error card detected: {path}")
+              print(f"valid: {path}")
+          PY
+
+      - name: Commit refreshed assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dashboard/*.svg
+          if git diff --cached --quiet; then
+            echo "No dashboard changes"
+          else
+            git commit -m "chore: refresh dashboard assets"
+            git push
+          fi

@@ -22,6 +22,43 @@ I'm open to collaborating on security tooling, privacy-focused software, and web
 
 ---
 
+## Dashboard
+
+### GitHub Intelligence
+
+![Radiant Blaze GitHub statistics: public commits, stars, pull requests, and issues](assets/dashboard/github-stats.svg)
+
+### Programming Languages
+
+![Radiant Blaze top programming languages by public repository code distribution](assets/dashboard/top-languages.svg)
+
+Language percentages reflect public repository code distribution, not proficiency.
+
+### Contribution Activity
+
+![Radiant Blaze GitHub contribution activity graph](assets/dashboard/activity-graph.svg)
+
+### Coding Analytics
+
+![Radiant Blaze WakaTime coding analytics card](assets/dashboard/wakatime.svg)
+
+![Radiant Blaze contribution streak: current streak, longest streak, and total contributions](assets/dashboard/streak.svg)
+
+### Latest Writing and CTF Research
+
+<!-- WRITING-LIST:START -->
+- [Making a Static Astro Site Feel Like an App](https://radiant-blaze.github.io/generated/posts/web-development/022-static-site-app-feel.html) · `2026-11-27`
+- [Building a Searchable Topic Layer](https://radiant-blaze.github.io/generated/posts/web-development/023-searchable-topic-layer.html) · `2026-11-20`
+- [hoe-ap · Digital Pakistan Red Team CTF](https://radiant-blaze.github.io/generated/writeups/Digital-Pakistan-Red-Team-CTF/hoe-ap.html) · `2026-11-14`
+- [Helios Vault · Digital Pakistan Red Team CTF](https://radiant-blaze.github.io/generated/writeups/Digital-Pakistan-Red-Team-CTF/helios-vault.html) · `2026-11-14`
+<!-- WRITING-LIST:END -->
+
+### Achievements
+
+![Radiant Blaze public activity milestones](assets/dashboard/trophies.svg)
+
+---
+
 ## Featured Projects
 
 ### [Lacuna](https://github.com/Radiant-Blaze/Lacuna)

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="wt-title wt-desc">
+  <title id="wt-title">WakaTime coding analytics</title>
+  <desc id="wt-desc">WakaTime analytics are optional and not configured for this profile.</desc>
+  <rect width="900" height="190" rx="10" fill="#0b0815" stroke="#30234d"/>
+  <text x="36" y="48" fill="#ffb347" font-family="'Courier New',monospace" font-size="13" letter-spacing="2">WAKATIME // CODING ANALYTICS</text>
+  <text x="36" y="96" fill="#fff7de" font-family="'Courier New',monospace" font-size="24" font-weight="700">Optional integration</text>
+  <text x="36" y="132" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">Configure WAKATIME_API_KEY to publish aggregate coding time, languages, and editors.</text>
+</svg>
