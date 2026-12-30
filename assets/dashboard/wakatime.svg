@@ -1,8 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="wt-title wt-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" role="img" aria-labelledby="wt-title wt-desc">
   <title id="wt-title">WakaTime coding analytics</title>
-  <desc id="wt-desc">WakaTime analytics are optional and not configured for this profile.</desc>
-  <rect width="900" height="190" rx="10" fill="#0b0815" stroke="#30234d"/>
+  <desc id="wt-desc">Locally generated WakaTime summary: total coding time 6d 8h, last seven days 0m. No project, machine, or file path data is included.</desc>
+  <rect width="900" height="336" rx="10" fill="#0b0815" stroke="#30234d"/>
   <text x="36" y="48" fill="#ffb347" font-family="'Courier New',monospace" font-size="13" letter-spacing="2">WAKATIME // CODING ANALYTICS</text>
-  <text x="36" y="96" fill="#fff7de" font-family="'Courier New',monospace" font-size="24" font-weight="700">Optional integration</text>
-  <text x="36" y="132" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">Configure WAKATIME_API_KEY to publish aggregate coding time, languages, and editors.</text>
+  <text x="36" y="90" fill="#fff7de" font-family="'Courier New',monospace" font-size="24" font-weight="700">Coding activity</text>
+  <text x="36" y="122" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">Total: 6d 8h</text>
+  <text x="220" y="122" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">Last 7 days: 0m</text>
+  <text x="36" y="164" fill="#fff7de" font-family="'Courier New',monospace" font-size="13">Python</text>
+  <rect x="250" y="153" width="300" height="8" fill="#241a3a"/>
+  <rect x="250" y="153" width="59" height="8" fill="#ffb347"/>
+  <text x="565" y="164" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">19.9%</text>
+  <text x="36" y="190" fill="#fff7de" font-family="'Courier New',monospace" font-size="13">C++</text>
+  <rect x="250" y="179" width="300" height="8" fill="#241a3a"/>
+  <rect x="250" y="179" width="30" height="8" fill="#ffb347"/>
+  <text x="565" y="190" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">10.2%</text>
+  <text x="36" y="216" fill="#fff7de" font-family="'Courier New',monospace" font-size="13">Other</text>
+  <rect x="250" y="205" width="300" height="8" fill="#241a3a"/>
+  <rect x="250" y="205" width="28" height="8" fill="#ffb347"/>
+  <text x="565" y="216" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">9.6%</text>
+  <text x="36" y="242" fill="#fff7de" font-family="'Courier New',monospace" font-size="13">Markdown</text>
+  <rect x="250" y="231" width="300" height="8" fill="#241a3a"/>
+  <rect x="250" y="231" width="26" height="8" fill="#ffb347"/>
+  <text x="565" y="242" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">9.0%</text>
+  <text x="36" y="268" fill="#fff7de" font-family="'Courier New',monospace" font-size="13">Text</text>
+  <rect x="250" y="257" width="300" height="8" fill="#241a3a"/>
+  <rect x="250" y="257" width="25" height="8" fill="#ffb347"/>
+  <text x="565" y="268" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">8.5%</text>
+  <text x="36" y="308" fill="#baaed6" font-family="'Courier New',monospace" font-size="13">Editors: VS Code, OMP, Copilot CLI</text>
 </svg>
