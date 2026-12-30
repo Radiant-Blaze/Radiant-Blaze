@@ -43,7 +43,7 @@ jobs:
       - name: Refresh locally hosted dashboard assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           SKIP_STATS: "1"
         run: python scripts/update_dashboard.py
 

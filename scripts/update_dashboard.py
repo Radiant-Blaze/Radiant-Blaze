@@ -225,8 +225,9 @@ def wakatime_svg(total_seconds: int, week_seconds: int, languages: list[dict], e
 
 def update_wakatime() -> None:
     path = DASHBOARD / "wakatime.svg"
-    key = os.environ.get("WAKATIME_API_KEY", "").strip()
-    if not key:
+    oauth_token = os.environ.get("WAKATIME_OAUTH_TOKEN", "").strip()
+    api_key = os.environ.get("WAKATIME_API_KEY", "").strip()
+    if not oauth_token and not api_key:
         if not path.exists():
             svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="wt-title wt-desc">
   <title id="wt-title">WakaTime coding analytics</title>
@@ -234,14 +235,17 @@ def update_wakatime() -> None:
   <rect width="900" height="190" rx="10" fill="{PALETTE["bg"]}" stroke="{PALETTE["border"]}"/>
   <text x="36" y="48" fill="{PALETTE["accent"]}" font-family="'Courier New',monospace" font-size="13" letter-spacing="2">WAKATIME // CODING ANALYTICS</text>
   <text x="36" y="96" fill="{PALETTE["text"]}" font-family="'Courier New',monospace" font-size="24" font-weight="700">Optional integration</text>
-  <text x="36" y="132" fill="{PALETTE["muted"]}" font-family="'Courier New',monospace" font-size="13">Configure WAKATIME_API_KEY to publish aggregate coding time, languages, and editors.</text>
+  <text x="36" y="132" fill="{PALETTE["muted"]}" font-family="'Courier New',monospace" font-size="13">Configure WAKATIME_OAUTH_TOKEN to publish aggregate coding time, languages, and editors.</text>
 </svg>'''
             write_if_valid(path, svg.encode("utf-8"))
         else:
             print("WakaTime secret not configured; keeping existing asset")
         return
 
-    headers = {"Authorization": "Basic " + base64.b64encode(key.encode()).decode()}
+    if oauth_token:
+        headers = {"Authorization": f"Bearer {oauth_token}"}
+    else:
+        headers = {"Authorization": "Basic " + base64.b64encode(api_key.encode()).decode()}
     try:
         all_time = json.loads(fetch("https://wakatime.com/api/v1/users/current/stats/all_time", headers))
         week = json.loads(fetch("https://wakatime.com/api/v1/users/current/stats/last_7_days", headers))
