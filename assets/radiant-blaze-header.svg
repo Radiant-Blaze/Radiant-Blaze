@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="rb-title rb-desc">
+  <title id="rb-title">Radiant Blaze — Talha Ahmed</title>
+  <desc id="rb-desc">Dark terminal-inspired banner for Radiant Blaze, the cybersecurity profile of Talha Ahmed. The banner reads: Radiant Blaze, security engineering; Talha Ahmed; Cybersecurity, DFIR, privacy-first software.</desc>
+
+  <defs>
+    <linearGradient id="rb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0815"/>
+      <stop offset="0.58" stop-color="#171329"/>
+      <stop offset="1" stop-color="#241a3a"/>
+    </linearGradient>
+    <pattern id="rb-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#30234d" stroke-width="1" opacity="0.42"/>
+    </pattern>
+    <pattern id="rb-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#fff7de" opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#rb-bg)"/>
+  <rect width="1200" height="300" fill="url(#rb-grid)"/>
+  <rect width="1200" height="300" fill="url(#rb-scan)"/>
+
+  <rect x="0" y="0" width="8" height="300" fill="#ffb347"/>
+  <rect x="64" y="38" width="10" height="10" fill="#ffb347"/>
+  <text x="86" y="48" fill="#baaed6" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="2">PROFILE // 01</text>
+
+  <g>
+    <rect x="76" y="92" width="64" height="64" fill="#30234d"/>
+    <rect x="64" y="80" width="64" height="64" fill="#ffb347" stroke="#0b0815" stroke-width="4"/>
+    <text x="96" y="122" text-anchor="middle" fill="#0b0815" font-family="'Courier New', Courier, monospace" font-size="24" font-weight="700">RB</text>
+  </g>
+
+  <text x="176" y="106" fill="#ffb347" font-family="'Courier New', Courier, monospace" font-size="14" letter-spacing="3">RADIANT BLAZE // SECURITY ENGINEERING</text>
+  <text x="176" y="172" fill="#fff7de" font-family="'Courier New', Courier, monospace" font-size="56" font-weight="700">TALHA AHMED</text>
+  <text x="176" y="214" fill="#baaed6" font-family="'Courier New', Courier, monospace" font-size="20">Cybersecurity · DFIR · Privacy-first software</text>
+
+  <g opacity="0.95">
+    <rect x="1032" y="82" width="16" height="16" fill="#ffb347"/>
+    <rect x="1056" y="82" width="16" height="16" fill="#30234d"/>
+    <rect x="1080" y="82" width="16" height="16" fill="#ffb347"/>
+    <rect x="1032" y="106" width="16" height="16" fill="#30234d"/>
+    <rect x="1056" y="106" width="16" height="16" fill="#ffb347"/>
+    <rect x="1080" y="106" width="16" height="16" fill="#30234d"/>
+    <rect x="1032" y="130" width="16" height="16" fill="#ffb347"/>
+    <rect x="1056" y="130" width="16" height="16" fill="#30234d"/>
+    <rect x="1080" y="130" width="16" height="16" fill="#ffb347"/>
+  </g>
+
+  <line x1="64" y1="266" x2="1136" y2="266" stroke="#30234d" stroke-width="2"/>
+  <rect x="64" y="263" width="96" height="6" fill="#ffb347"/>
+  <text x="1136" y="286" text-anchor="end" fill="#baaed6" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="1">radiant-blaze.github.io</text>
+  <text x="64" y="286" fill="#baaed6" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="1">BS CYBERSECURITY STUDENT</text>
+</svg>
